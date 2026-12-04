@@ -46,7 +46,7 @@ const CONFIG = {
     classification: "Secret Individu",
     statut: "Classifié",                   // affiché en tampon rouge
     volume: "Volume XIV sur ∞",
-    agentReferent: "agent lilian", // apparaît caviardé
+    agentReferent: "agent Lilian/Maylis", // apparaît caviardé
   },
 
   /* ---------- PAGE D'ACCUEIL ---------- */
@@ -102,36 +102,33 @@ const CONFIG = {
   },
 
   /* =================================================================
-     01 – FICHE D'IDENTITÉ
-     Astuce valable partout : entourez un passage de ||doubles barres||
-     pour le caviarder (barre noire).
+    01 – FICHE D'IDENTITÉ
+    Astuce valable partout : entourez un passage de ||doubles barres||
+    pour le caviarder (barre noire).
      ================================================================= */
   fiche: {
     photo: "assets/img/identite.png",          // ex. "assets/img/identite.jpg"
-    fonction: "[Enorme acteur et humouriste]", // ex. « Inspecteur général des siestes »
-    lieuDecouverte: "[Zagreb]",
-    signesParticuliers: "[jamais dans le 15eme arrondissement]",
+    fonction: "Enorme acteur et humouriste", // ex. « Inspecteur général des siestes »
+    lieuDecouverte: "Zagreb",
+    signesParticuliers: "jamais dans le 15eme arrondissement",
     competences: [
-      "[maitrise du ballon rond]",
-      "[acteur]",
-      "[project manager hors pair]",
+      "Maitrise du ballon rond",
+      "Acteur",
+      "Project manager hors pair",
     ],
     defauts: [
-      "[choix de boissons difficile]",
-      "[parfait]",
-      "[DEFAUT_RECENSE_3]",
+      "Parfait",
+      "Pessimiste sur les bords",
     ],
     // niveau de 1 à 5 : 1 Vert · 2 Jaune · 3 Orange · 4 Rouge · 5 Écarlate
-    dangerosite: { niveau: 3, commentaire: "[COMMENTAIRE_SUR_LA_DANGEROSITE]" },
+    dangerosite: { niveau: 3, commentaire: "Se méfier du sujet, malgré son apparence charmante il peut être dangereux !" },
     etatPsychologique: {
-      diagnostic: "[DIAGNOSTIC_FICTIF]",
+      diagnostic: "Le sujet présente un état psychologique complexe, marqué par des fluctuations d'humeur et des comportements parfois imprévisibles. ",
       observations:
-        "Lors des entretiens, le sujet s'est montré [ATTITUDE_DU_SUJET]. " +
-        "Les praticiens ont relevé une tendance marquée à ||[DETAIL_CONFIDENTIEL]||, " +
-        "dont l'origine demeure inexpliquée.",
-      recommandation: "[RECOMMANDATION_DU_PSYCHOLOGUE]",
+        "Lors des entretiens, le sujet s'est montré d'une aisance déconcertante et a su user de ses talents d'acteur pour manipuler les perceptions des praticiens. " ,
+      recommandation: "Une surveillance continue est recommandée, ainsi qu'une évaluation psychologique approfondie pour mieux comprendre les motivations et les comportements du sujet.",
     },
-    villeSignature: "[VILLE]",
+    villeSignature: "Crosne",
   },
 
   /* =================================================================
@@ -144,25 +141,18 @@ const CONFIG = {
      ================================================================= */
   citations: [
     {
-      texte: "[CITATION_01]",
-      contexte: "[CONTEXTE_DE_LA_CITATION_01]",
-      date: "[DATE_APPROXIMATIVE_01]",
+      texte: "ELle a fait des choix",
+      contexte: "Goumin",
+      date: "2026",
       gravite: 2,
-      analyse: "[ANALYSE_INSTITUTIONNELLE_ABSURDE_01]",
+      analyse: "Dans un élan de lucidité, le sujet a reconnu que la personne concernée avait pris des décisions. Le Bureau salue cette prise de conscience.",
     },
     {
-      texte: "[CITATION_02]",
-      contexte: "[CONTEXTE_DE_LA_CITATION_02]",
-      date: "[DATE_APPROXIMATIVE_02]",
-      gravite: 4,
-      analyse: "[ANALYSE_INSTITUTIONNELLE_ABSURDE_02]",
-    },
-    {
-      texte: "[CITATION_03]",
-      contexte: "[CONTEXTE_DE_LA_CITATION_03]",
-      date: "[DATE_APPROXIMATIVE_03]",
+      texte: "Si je passe une mauvaise soirée, tout le monde passe une mauvaise soirée",
+      contexte: "Piqué dans son égo, le sujet a décidé de punir ses proches pour son propre mal-être.",
+      date: "2026",
       gravite: 5,
-      analyse: "[ANALYSE_INSTITUTIONNELLE_ABSURDE_03]",
+      analyse: "L'individu semble montrer une certaine apétence et satisfaction liée au malheur de ses proches. Cette tendance psychopatique pourrait amener à des actes potentiellements violents. A SURVEILLER ATTENTIVEMENT !",
     },
   ],
 
@@ -175,41 +165,45 @@ const CONFIG = {
   affaires: [
     {
       reference: "AF-2017-003",
-      titre: "[TITRE_DE_L_AFFAIRE_01]",
-      date: "[DATE_DES_FAITS_01]",
-      lieu: "[LIEU_DES_FAITS_01]",
-      statut: "non-resolue",
-      description: "[DESCRIPTION_DES_FAITS_01]\n\n[SUITE_DE_LA_DESCRIPTION_01]",
+      titre: "Le miroir dentifricé",
+      date: "26/07/2025",
+      lieu: "Zagreb, Croatie",
+      statut: "en-cours",
+      description: "Au cours d'une mission à Zagreb, l'individu aurait été mêlé à une affaire de dégradation de logement.\n\nAccompagné de complices, {surnom} aurait tenté de masquer les faits, oubliant le miroir de la salle de bain et laissant des effets personnels au sein du logement. Les auteurs n'ont pas étés inculpés pour leur délit...",
       preuves: [
-        { src: "assets/img/exemple-scelle-1.svg", legende: "[LEGENDE_DE_LA_PREUVE_01]" },
-        { src: "assets/img/exemple-photo-3.svg", legende: "[LEGENDE_DE_LA_PREUVE_02]" },
+        { src: "assets/img/miroir.jpeg", legende: "Miroir de la salle de bain" },
+        { src: "assets/img/tshirt.jpeg", legende: "T-shirt abandonné" },
+        { src: "assets/img/cles.jpeg", legende: "Clés oubliée" },
       ],
-      conclusion: "[CONCLUSION_OFFICIELLE_RIDICULE_01]",
+      conclusion: "L'affaire reste en cours d'investigation. Le Bureau recommande une surveillance accrue de l'individu lors de ses déplacements à l'étranger, ainsi qu'une évaluation psychologique approfondie pour déterminer les motivations derrière ces actes de dégradation.",
     },
     {
       reference: "AF-2019-011",
-      titre: "[TITRE_DE_L_AFFAIRE_02]",
-      date: "[DATE_DES_FAITS_02]",
-      lieu: "[LIEU_DES_FAITS_02]",
+      titre: "Activités suspectes à l'ECE",
+      date: "03/02/2026",
+      lieu: "Paris, France",
       statut: "classee",
-      description: "[DESCRIPTION_DES_FAITS_02]",
+      description: "Le sujet est suspecté d'activités illégales au sein de l'établissement scolaire \"Ecole Centrale d'Electronique\" (ECE). Il aurait lui-même fourni des preuves de sa présence sur les lieux sur les réseaux sociaux.",
       preuves: [
-        { src: "assets/img/exemple-photo-1.svg", legende: "[LEGENDE_DE_LA_PREUVE_03]" },
+        { src: "assets/img/ecenuit.jpeg", legende: "\"J’suis en pause, vous êtes où les copains ?\"" },
       ],
-      conclusion: "[CONCLUSION_OFFICIELLE_RIDICULE_02]",
+      conclusion: "L'affaire est classée. Le Bureau recommande de surveiller les activités du sujet sur les réseaux sociaux.",
     },
     {
       reference: "AF-2023-027",
-      titre: "[TITRE_DE_L_AFFAIRE_03]",
-      date: "[DATE_DES_FAITS_03]",
-      lieu: "[LIEU_DES_FAITS_03]",
+      titre: "Sortie nocturne",
+      date: "Toutes les semaines",
+      lieu: "Roadmap",
       statut: "en-cours",
       // Document verrouillé : illisible tant que la section Ω n'est pas ouverte.
       verrouille: true,
       messageVerrou: "Ce dossier relève du Secret Défense Individuelle. Même le sujet n'y a pas accès.",
-      description: "[DESCRIPTION_DES_FAITS_03]",
-      preuves: [],
-      conclusion: "[CONCLUSION_OFFICIELLE_RIDICULE_03]",
+      description: "Le sujet est régulièrement aperçu en train de sortir la nuit, souvent accompagné de personnes non identifiées de types féminines dans les mêmes lieux listés ci-dessous : ",
+      preuves: [
+        {src: "assets/img/champdemars.png", legende: "Lieu des sorties nocturnes" },
+        {src: "assets/img/crepe.png", legende: "Lieu des sorties nocturnes" },
+      ],
+      conclusion: "L'affaire est en cours d'investigation. Le suspect reste assez discret sur ses fréquentations et ses activités nocturnes. Le Bureau recommande une surveillance accrue et la collecte de preuves supplémentaires pour déterminer la nature exacte de ces sorties.",
     },
   ],
 
@@ -221,37 +215,34 @@ const CONFIG = {
      avec une image d'aperçu (poster) pour un chargement rapide.
      ================================================================= */
   medias: [
-    { type: "photo",   src: "assets/img/exemple-photo-1.svg", legende: "[LEGENDE_MEDIA_01]", date: "[DATE_01]" },
-    { type: "photo",   src: "assets/img/exemple-photo-2.svg", legende: "[LEGENDE_MEDIA_02]", date: "[DATE_02]" },
-    { type: "video",   src: "assets/video/exemple.mp4", poster: "assets/img/exemple-video.svg", legende: "[LEGENDE_MEDIA_03]", date: "[DATE_03]" },
-    { type: "capture", src: "assets/img/exemple-capture-1.svg", legende: "[LEGENDE_MEDIA_04]", date: "[DATE_04]" },
-    { type: "photo",   src: "assets/img/exemple-photo-3.svg", legende: "[LEGENDE_MEDIA_05]", date: "[DATE_05]" },
-    { type: "photo",   src: "assets/img/exemple-photo-4.svg", legende: "[LEGENDE_MEDIA_06]", date: "[DATE_06]",
-      verrouille: true, messageVerrou: "Cliché saisi par la Commission de Protection de l'Image du Sujet. Pour votre bien." },
+    { type: "photo",   src: "assets/img/bogoss.jpg", legende: "La première sortie des deux acolytes", date: "10/01/2026" },
+    { type: "photo",   src: "assets/img/megane.png", legende: "La légende", date: "Un jour, on espère..." },
+    { type: "photo", src: "assets/img/AlikebabaTeam.jpeg", legende: "L'équipe Alikebaba", date: "13/05/2026" },
   ],
 
   /* =================================================================
      05 – DISTINCTIONS HONORIFIQUES
      ================================================================= */
-  signataireDistinctions: "[NOM_DU_PRESIDENT_DE_LA_COMMISSION]",
+  signataireDistinctions: "Juge Meltin's", // signe les distinctions
   distinctions: [
     {
-      titre: "Prix Nobel de la mauvaise foi",
-      motif: "pour [MOTIF_DE_LA_DISTINCTION_01]",
-      mention: "Décerné à l'unanimité, moins une voix (la sienne).",
-      date: "[DATE_DE_REMISE_01]",
+      titre: "Médaille de l'amitié la plus rapide",
+      motif: "record établi en un an pour avoir trouvé un ami fidèle et loyal",
+      mention: "Mention spéciale pour la découverte de Mozzafiato.",
+      date: "2026",
     },
+    
     {
-      titre: "Médaille du mérite pour services inexistants",
-      motif: "pour [MOTIF_DE_LA_DISTINCTION_02]",
-      mention: "Aucun service n'a été rendu. La Commission tient à le souligner.",
-      date: "[DATE_DE_REMISE_02]",
-    },
-    {
-      titre: "Record mondial de [PRIVATE_JOKE]",
-      motif: "pour [MOTIF_DE_LA_DISTINCTION_03]",
+      titre: "Record mondial de Roadmap",
+      motif: "pour le plus grand nombre de roadmaps réalisés en un temps record",
       mention: "Record homologué par un huissier qui a demandé à rester anonyme.",
-      date: "[DATE_DE_REMISE_03]",
+      date: "2026",
+    },
+    {
+      titre: "Médaille de la soeur la plus goatesque",
+      motif: "pour avoir à te supporter au quotidien, elle mérite bien une médaille",
+      mention: "Force à elle... et à toi aussi, on sait que c'est pas facile tous les jours.",
+      date: "2026",
     },
   ],
 
@@ -261,16 +252,13 @@ const CONFIG = {
      barre: true → affiche une barre (en %). Au-delà de 100 : « HORS ÉCHELLE ».
      ================================================================= */
   statistiques: {
-    parEtude: 4, // nombre de statistiques par étude
+    parEtude: 5, // nombre de statistiques par étude
     modeles: [
-      { texte: "{n} % de ses phrases commencent par « [EXPRESSION_FAVORITE] »", min: 61, max: 98, barre: true },
-      { texte: "Probabilité qu'il lise cette statistique jusqu'au bout : {n} %", min: 3, max: 27, barre: true },
-      { texte: "Nombre de fois où il a eu raison cette année : {n} (chiffre contesté)", min: 0, max: 3 },
-      { texte: "Temps quotidien consacré à [ACTIVITE_FAVORITE] : {n} h", min: 4, max: 19 },
-      { texte: "Indice de mauvaise foi relevé ce jour : {n} / 10", min: 8, max: 10 },
-      { texte: "{n} % des témoins interrogés déclarent « ne pas vouloir en parler »", min: 40, max: 95, barre: true },
-      { texte: "Niveau de [TRAIT_DE_CARACTERE] détecté : {n} %", min: 112, max: 340, barre: true },
-      { texte: "Dossiers ouverts à son sujet ce mois-ci : {n}", min: 12, max: 4812 },
+      { texte: "{n} % de ses phrases commencent par « Dingue »", min: 61, max: 98, barre: true },
+      { texte: "Temps quotidien consacré à Claude : {n} h", min: 4, max: 19 },
+      { texte: "Budget mensuel consacré au Meltin's : {n} €", min: 100, max: 3000 },
+      { texte: "Niveau de fatigue détecté : {n} %", min: 112, max: 340, barre: true },
+      { texte: "Dossiers ouverts à son sujet ce mois-ci : {n}", min: 12, max: 412 },
     ],
   },
 
@@ -282,16 +270,13 @@ const CONFIG = {
      ================================================================= */
   motDePasse: "football",
   secret: {
-    indice: "activité pratiqué par le sujet", // affiché après 2 erreurs
+    indice: "Activité pratiquée par le sujet", // affiché après 2 erreurs
     titre: "Joyeux anniversaire, {prenom}",
     message:
-      "[PARAGRAPHE_1_DU_MESSAGE_D_ANNIVERSAIRE]\n\n" +
-      "[PARAGRAPHE_2_DU_MESSAGE_D_ANNIVERSAIRE]",
+      "On te souhaite encore un joyeux anniversaire, {prenom} ! Une année pleine de succès et de belles rencontres à emmener à la Crême de Paris 🤣\n\n" ,
     signature: "Le meltin's group",
-    photo: "assets/img/exemple-photo-1.svg", // "" pour ne pas en mettre
-    video: "",                                // ex. "assets/video/message.mp4"
-    poster: "",                               // image d'aperçu de la vidéo
-  },
+    photo: "assets/img/hb.png", // "" pour ne pas en mettre
+      },
   // Raisons tirées au hasard quand on demande à déverrouiller un document
   refusDeclassification: [
     "Formulaire rempli au stylo de la mauvaise couleur.",
